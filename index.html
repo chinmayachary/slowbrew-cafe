@@ -1,0 +1,481 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SLOWBREW. | Specialty Coffee</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <a href="#home" class="logo">
+            SLOWBREW<span>.</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#experience">Experience</a></li>
+        </ul>
+
+        <a href="#menu" class="nav-btn">Explore Menu ↗</a>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="tagline">SPECIALTY COFFEE · EST. 2026</p>
+
+            <h1>
+                TAKE LIFE<br>
+                <span>SLOWLY.</span>
+            </h1>
+
+            <p class="hero-description">
+                Good coffee, good people, and little moments
+                worth enjoying.
+            </p>
+
+            <a href="#menu" class="hero-btn">
+                EXPLORE OUR MENU ↗
+            </a>
+
+        </div>
+
+
+        <div class="hero-visual">
+
+            <div class="coffee-circle"></div>
+
+            <div class="cup">
+
+                <div class="coffee"></div>
+
+                <div class="cup-body">
+                    SLOWBREW.
+                </div>
+
+                <div class="cup-handle"></div>
+
+            </div>
+
+            <div class="saucer"></div>
+
+            <div class="coffee-stamp">
+                CRAFTED<br>WITH CARE
+                <span>✳</span>
+            </div>
+
+            <p class="visual-caption">
+                A LITTLE MOMENT OF BLISS.
+            </p>
+
+        </div>
+
+        <div class="hero-label">
+            GOOD COFFEE. SLOW DAYS.
+        </div>
+
+    </section>
+
+
+    <!-- COFFEE COLLECTION -->
+
+    <section class="collection" id="menu">
+
+        <div class="collection-heading">
+
+            <div>
+                <p class="section-tag">MADE WITH PASSION</p>
+
+                <h2>
+                    OUR SIGNATURE<br>
+                    <span>BREWS.</span>
+                </h2>
+            </div>
+
+            <p class="collection-intro">
+                Every cup has a story. Discover your
+                new favourite in our little collection.
+            </p>
+
+        </div>
+
+
+        <!-- FILTER BUTTONS -->
+
+        <div class="menu-filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="hot">
+                Hot Coffee
+            </button>
+
+            <button class="filter-btn" data-filter="cold">
+                Cold Coffee
+            </button>
+
+        </div>
+
+
+        <!-- COFFEE CARDS -->
+
+        <div class="coffee-grid">
+
+
+            <!-- LATTE -->
+
+            <div class="coffee-card" data-category="hot">
+
+                <div class="drink-art art-one">
+
+                    <div class="drink-cup">
+                        <div class="drink-liquid"></div>
+                    </div>
+
+                    <span class="drink-number">01</span>
+
+                    <button class="favorite-btn" aria-label="Add Classic Latte to favourites">
+                        ♡
+                    </button>
+
+                </div>
+
+                <div class="drink-info">
+
+                    <div>
+                        <h3>CLASSIC LATTE</h3>
+                        <p>Rich espresso meets silky milk.</p>
+                    </div>
+
+                    <span class="price">₹160</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- MOCHA -->
+
+            <div class="coffee-card" data-category="hot">
+
+                <div class="drink-art art-two">
+
+                    <div class="drink-cup">
+                        <div class="drink-liquid"></div>
+                    </div>
+
+                    <span class="drink-number">02</span>
+
+                    <button class="favorite-btn" aria-label="Add Mocha Magic to favourites">
+                        ♡
+                    </button>
+
+                </div>
+
+                <div class="drink-info">
+
+                    <div>
+                        <h3>MOCHA MAGIC</h3>
+                        <p>Chocolate, espresso and pure joy.</p>
+                    </div>
+
+                    <span class="price">₹190</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- AMERICANO -->
+
+            <div class="coffee-card" data-category="cold">
+
+                <div class="drink-art art-three">
+
+                    <div class="drink-cup">
+                        <div class="drink-liquid"></div>
+                    </div>
+
+                    <span class="drink-number">03</span>
+
+                    <button class="favorite-btn" aria-label="Add Iced Americano to favourites">
+                        ♡
+                    </button>
+
+                </div>
+
+                <div class="drink-info">
+
+                    <div>
+                        <h3>ICED AMERICANO</h3>
+                        <p>Bold, refreshing and beautifully simple.</p>
+                    </div>
+
+                    <span class="price">₹140</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="collection-footer">
+
+            <span>GOOD THINGS TAKE TIME.</span>
+            <span>MADE FRESH, EVERY DAY. ↗</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- OUR STORY -->
+
+    <section class="story" id="story">
+
+        <div class="story-visual">
+
+            <div class="story-circle"></div>
+
+            <div class="story-card">
+
+                <span class="story-small">
+                    SLOWBREW. ORIGINAL
+                </span>
+
+                <h3>
+                    PAUSE.<br>
+                    POUR.<br>
+                    REPEAT.
+                </h3>
+
+                <span class="story-symbol">✳</span>
+
+            </div>
+
+            <span class="story-side-text">
+                EST. 2026 — MADE WITH LOVE
+            </span>
+
+        </div>
+
+
+        <div class="story-content">
+
+            <p class="section-tag">A LITTLE ABOUT US</p>
+
+            <h2>
+                NOT JUST<br>
+                COFFEE. <span>A FEELING.</span>
+            </h2>
+
+            <p class="story-description">
+                We believe the best moments in life don't need
+                to be rushed. A quiet morning, a good conversation,
+                or simply your favourite cup of coffee.
+
+                At SLOWBREW, we bring these little moments together
+                with carefully crafted coffee and a welcoming space.
+            </p>
+
+            <a href="#experience" class="story-btn">
+                DISCOVER OUR WORLD ↗
+            </a>
+
+
+            <div class="story-stats">
+
+                <div>
+                    <h3>100%</h3>
+                    <p>GOOD VIBES</p>
+                </div>
+
+                <div>
+                    <h3>01</h3>
+                    <p>SHARED PASSION</p>
+                </div>
+
+                <div>
+                    <h3>∞</h3>
+                    <p>COFFEE MOMENTS</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CAFE EXPERIENCE -->
+
+    <section class="experience" id="experience">
+
+        <div class="experience-heading">
+
+            <p class="section-tag">MORE THAN JUST A CUP</p>
+
+            <h2>
+                THE ART OF <span>SLOW LIVING.</span>
+            </h2>
+
+            <p>
+                Some places just feel like home.
+                We hope ours feels that way.
+            </p>
+
+        </div>
+
+
+        <div class="experience-grid">
+
+
+            <div class="experience-card experience-one">
+
+                <div class="experience-icon">☀</div>
+
+                <div class="experience-info">
+
+                    <span>01 — THE ATMOSPHERE</span>
+
+                    <h3>
+                        YOUR LITTLE<br>
+                        ESCAPE.
+                    </h3>
+
+                    <p>
+                        A cosy corner, warm lights
+                        and time that doesn't rush.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="experience-card experience-two">
+
+                <div class="experience-icon">✳</div>
+
+                <div class="experience-info">
+
+                    <span>02 — THE CRAFT</span>
+
+                    <h3>
+                        MADE WITH<br>
+                        INTENTION.
+                    </h3>
+
+                    <p>
+                        Thoughtfully prepared drinks,
+                        made one cup at a time.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="experience-card experience-three">
+
+                <div class="experience-icon">♡</div>
+
+                <div class="experience-info">
+
+                    <span>03 — THE PEOPLE</span>
+
+                    <h3>
+                        GOOD PEOPLE.<br>
+                        GOOD DAYS.
+                    </h3>
+
+                    <p>
+                        Come as you are.
+                        There's always room for one more.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="experience-bottom">
+
+            <span>TAKE A BREATH. YOU'RE HERE.</span>
+            <span>SLOWBREW. — EST. 2026</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div>
+                <a href="#home" class="footer-logo">
+                    SLOWBREW<span>.</span>
+                </a>
+
+                <p>
+                    Good coffee. Slow days.
+                    Better moments.
+                </p>
+            </div>
+
+            <div class="footer-links">
+
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#story">Our Story</a>
+                <a href="#experience">Experience</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>© 2026 SLOWBREW. ALL RIGHTS RESERVED.</span>
+
+            <a href="#home">BACK TO TOP ↑</a>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
